@@ -16,11 +16,11 @@
 	shallow = true
 [submodule "red_pitaya/mlib_devel"]
 	path = red_pitaya/mlib_devel
-	url = https://github.com/casper-astro/mlib_devel.git
+	url = https://github.com/ska-sa/mlib_devel
 	shallow = true
 [submodule "rfsoc/mlib_devel"]
 	path = rfsoc/mlib_devel
-	url = http://github.com/casper-astro/mlib_devel
+	url = https://github.com/ska-sa/mlib_devel
 	shallow = true
 [submodule "alveo/mlib_devel"]
 	path = alveo/mlib_devel
